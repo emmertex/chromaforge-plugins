@@ -1,0 +1,6 @@
+# Convert on Import: converts raw files to DNG while an import prepares them, with Chromaforge's
+# own converter or an installed one (DNGLab, Adobe DNG Converter); any failure imports the original.
+repo = "emmertex/chromaforge-convert-on-import"
+maintainers = ["emmertex"]
+tier = "community"
+tags = ["import", "dng", "convert", "raw"]
