@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-10T09:41:21Z",
+ "generated": "2026-12-13T10:45:09Z",
  "source": "https://github.com/emmertex/chromaforge-plugins",
  "plugins": [
   {
@@ -283,6 +283,54 @@
    "released": "2026-11-13T03:15:52Z",
    "tag": "v0.1.1",
    "record": "chromakode-film"
+  },
+  {
+   "id": "io.github.emmertex.archive-copy",
+   "name": "Import Archive Copy",
+   "version": "0.1.0",
+   "kind": "plugin",
+   "tier": "community",
+   "summary": "Copies every imported photo, with its sidecars and companion JPEG, to an archive folder, verified against the photo's hash",
+   "description": "Copies every imported photo, with its sidecars and companion JPEG, to an archive folder, verified against the photo's hash",
+   "author": "emmertex",
+   "tags": [
+    "import",
+    "backup",
+    "archive",
+    "copy"
+   ],
+   "platforms": [
+    "macos",
+    "windows",
+    "linux",
+    "android"
+   ],
+   "url": "https://github.com/emmertex/chromaforge-archive-copy/releases/download/v0.1.0/chromaforge_archive_copy.wasm",
+   "sha256": "bd4cf6401e3e22a16651947674b28d22cd29775fb9a0b8de16a1afc9c2a02212",
+   "size": 219044,
+   "requires": [
+    "settings",
+    "folderSettings",
+    "fsFiles",
+    "afterImport",
+    "importFiles",
+    "jobSpawn"
+   ],
+   "permissions": [
+    "catalog"
+   ],
+   "network": [],
+   "fs": [],
+   "programs": [],
+   "stamped": true,
+   "signer": "dca8 8496 7c23 d19f",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/emmertex/chromaforge-archive-copy",
+   "repository": "https://github.com/emmertex/chromaforge-archive-copy",
+   "changelog": "https://github.com/emmertex/chromaforge-archive-copy/releases/tag/v0.1.0",
+   "released": "2026-12-03T11:24:02Z",
+   "tag": "v0.1.0",
+   "record": "archive-copy"
   },
   {
    "id": "io.github.emmertex.racing-tagger",
