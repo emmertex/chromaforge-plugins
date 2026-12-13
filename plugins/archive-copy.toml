@@ -1,0 +1,6 @@
+# Import Archive Copy: copies every imported photo (and, if chosen, its sidecars and companion
+# JPEG) to an archive folder, verified against the photo's hash; failures are listed and retried.
+repo = "emmertex/chromaforge-archive-copy"
+maintainers = ["emmertex"]
+tier = "community"
+tags = ["import", "backup", "archive", "copy"]
