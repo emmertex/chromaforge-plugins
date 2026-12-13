@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-13T10:45:09Z",
+ "generated": "2026-12-13T10:45:33Z",
  "source": "https://github.com/emmertex/chromaforge-plugins",
  "plugins": [
   {
@@ -283,6 +283,62 @@
    "released": "2026-11-13T03:15:52Z",
    "tag": "v0.1.1",
    "record": "chromakode-film"
+  },
+  {
+   "id": "io.github.emmertex.convert-on-import",
+   "name": "Convert on Import",
+   "version": "0.1.0",
+   "kind": "plugin",
+   "tier": "community",
+   "summary": "Converts raw files to DNG as they are imported, with the built-in converter or an installed one",
+   "description": "Converts raw files to DNG as they are imported, with the built-in converter or an installed one",
+   "author": "emmertex",
+   "tags": [
+    "import",
+    "dng",
+    "convert",
+    "raw"
+   ],
+   "platforms": [
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "url": "https://github.com/emmertex/chromaforge-convert-on-import/releases/download/v0.1.0/convert-on-import.wasm",
+   "sha256": "39121db29f44b2ec4c2e2d0893a74c900af6cf420ce47ae5637b00eedd79379a",
+   "size": 189625,
+   "requires": [
+    "about",
+    "settings",
+    "programs",
+    "programRun",
+    "beforeImport",
+    "afterImport",
+    "importFiles",
+    "convert",
+    "fsFiles",
+    "folderSettings",
+    "jobSpawn"
+   ],
+   "permissions": [
+    "catalog",
+    "programs"
+   ],
+   "network": [],
+   "fs": [],
+   "programs": [
+    "DNGLab",
+    "Adobe DNG Converter"
+   ],
+   "stamped": true,
+   "signer": "dca8 8496 7c23 d19f",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/emmertex/chromaforge-convert-on-import",
+   "repository": "https://github.com/emmertex/chromaforge-convert-on-import",
+   "changelog": "https://github.com/emmertex/chromaforge-convert-on-import/releases/tag/v0.1.0",
+   "released": "2026-12-03T11:24:06Z",
+   "tag": "v0.1.0",
+   "record": "convert-on-import"
   },
   {
    "id": "io.github.emmertex.archive-copy",
