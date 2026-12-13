@@ -44,5 +44,5 @@ allow. [docs/review.md](docs/review.md) says what each tier does and doesn't pro
 - [docs/review.md](docs/review.md): the tiers, the review checklist, reporting a plug-in
 - [docs/maintaining.md](docs/maintaining.md): repository settings, the workflows, running the tool locally
 
-The tools and documents are MIT-licensed ([LICENSE](LICENSE)). Each plug-in keeps its own licence,
-shown in the app.
+The tools and documents are licensed under the [GNU GPL v3 or later](LICENSE) (GPL-3.0-or-later), the same as
+Chromaforge. Each plug-in keeps its own licence, shown in the app.
